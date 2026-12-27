@@ -47,14 +47,21 @@ holtekcontrol help
 All four DPI values must be given together. Each must be between 100 and 12000, in steps of 100. Can be different on your mouse.
 
 # Warnings
-Settings are written permanently to the mouse. There is no factory reset.
-The DPI encoding comes from a different mouse with the same chip and may not work on every model that has the same ID. It overwrites the existing DPI table.
-Several brands share this USB ID, so effects may behave differently.
-If you get a "GLIBC ... not found" error on an older distribution, rebuild the program on that system.
-If you get "Key not found", unplug the mouse and plug it back in.
+· Settings are written permanently to the mouse. There is no factory reset.
+
+· The DPI encoding comes from a different mouse with the same chip and may not work on every model that has the same ID. It overwrites the existing DPI table.
+
+· Several brands share this USB ID, so effects may behave differently.
+
+· If you get a "GLIBC ... not found" error on an older distribution, rebuild the program on that system.
+
+· If you get "Key not found", unplug the mouse and plug it back in.
 
 # Credits
 Protocol information comes from these projects:
+
 https://github.com/salahmak/holtek-a09f-config
+
 https://github.com/p741633/solakaka-sm809-custom-driver
+
 https://github.com/Obstinus/luomctl
