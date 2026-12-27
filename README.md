@@ -12,8 +12,11 @@ Polling rate: 1000, 500, 250, 125 Hz
 
 # Requirements
 x86_64 Linux
+
 A mouse with USB ID 04d9:a09f (check with lsusb)
+
 The program must be run with sudo, because it accesses the USB device directly.
+
 The prebuilt binary does not need Python.
 
 # Installation on your system (optional)
