@@ -29,15 +29,22 @@ sudo ./holtekcontrol rainbow
 
 # Usage
 sudo holtekcontrol static
+
 sudo holtekcontrol breathe 00ff00
+
 sudo holtekcontrol yoyo 0000ff
+
 sudo holtekcontrol rainbow
+
 sudo holtekcontrol ff0000
+
 sudo holtekcontrol hz 1000
+
 sudo holtekcontrol 800 1300 2000 3000 (for 4 DPI presets on the E-Signal LUOM G10, may not work on your mouse.)
+
 holtekcontrol help
 
-All four DPI values must be given together. Each must be between 100 and 12000, in steps of 100.
+All four DPI values must be given together. Each must be between 100 and 12000, in steps of 100. Can be different on your mouse.
 
 # Warnings
 Settings are written permanently to the mouse. There is no factory reset.
