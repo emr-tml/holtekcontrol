@@ -3,8 +3,11 @@ A small Linux command-line tool to set lighting, polling rate and DPI on mice wi
 
 # Features
 Lighting modes: static, breathe, yoyo, rainbow
+
 Custom colors in RRGGBB format
+
 Polling rate: 1000, 500, 250, 125 Hz
+
 4-stage DPI setting (experimental)
 
 # Requirements
@@ -31,7 +34,7 @@ sudo holtekcontrol yoyo 0000ff
 sudo holtekcontrol rainbow
 sudo holtekcontrol ff0000
 sudo holtekcontrol hz 1000
-sudo holtekcontrol 800 1300 2000 3000
+sudo holtekcontrol 800 1300 2000 3000 (for 4 DPI presets on the E-Signal LUOM G10, may not work on your mouse.)
 holtekcontrol help
 
 All four DPI values must be given together. Each must be between 100 and 12000, in steps of 100.
