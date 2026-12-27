@@ -1,7 +1,7 @@
 # holtekcontrol
 A small Linux command-line tool to set lighting, polling rate and DPI on mice with the 04d9:a09f chip.
 
-Tested on the E-Signal LUOM G10 and it works perfectly.
+Tested on the Excalibur EX8 and it works perfectly.
 # Features
 Lighting modes: static, breathe, yoyo, rainbow
 
